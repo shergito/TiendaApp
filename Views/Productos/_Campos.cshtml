@@ -1,0 +1,6 @@
+@model Producto
+<div asp-validation-summary="ModelOnly"></div>
+<label asp-for="Nombre"></label><input asp-for="Nombre" required maxlength="100"><span asp-validation-for="Nombre"></span>
+<label asp-for="Precio"></label><input asp-for="Precio" type="number" min="0.01" max="10000" step="0.01" required><span asp-validation-for="Precio"></span>
+<label asp-for="Stock"></label><input asp-for="Stock" type="number" min="0" required><span asp-validation-for="Stock"></span>
+<label asp-for="FechaVencimiento"></label><input asp-for="FechaVencimiento" type="date" required><span asp-validation-for="FechaVencimiento"></span>

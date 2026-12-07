@@ -1,0 +1,84 @@
+@{
+    ViewData["Title"] = "Promociones del mes";
+}
+
+<section style="padding: 25px;">
+
+    <div style="background: #145b46;
+                color: white;
+                padding: 30px;
+                border-radius: 12px;
+                text-align: center;">
+
+        <h1>Promociones del mes</h1>
+
+        <h2>Barrio Norte</h2>
+
+        <p>@ViewData["Message"]</p>
+
+        <p>Bienvenidos a la tienda La Económica.</p>
+
+    </div>
+
+    <h2 style="margin-top: 25px;">
+        Nuestras promociones
+    </h2>
+
+    <p>Productos destacados de nuestra tienda.</p>
+
+    <div style="display: flex;
+                flex-wrap: wrap;
+                gap: 20px;">
+
+        <div style="border: 1px solid #ddd;
+                    padding: 20px;
+                    border-radius: 10px;
+                    flex: 1;">
+
+            <h3>Arroz 1 kg</h3>
+            <p>Precio de oferta</p>
+            <h2 style="color: #145b46;">Bs. 10.00</h2>
+
+        </div>
+
+        <div style="border: 1px solid #ddd;
+                    padding: 20px;
+                    border-radius: 10px;
+                    flex: 1;">
+
+            <h3>Aceite 900 ml</h3>
+            <p>Precio de oferta</p>
+            <h2 style="color: #145b46;">Bs. 16.00</h2>
+
+        </div>
+
+        <div style="border: 1px solid #ddd;
+                    padding: 20px;
+                    border-radius: 10px;
+                    flex: 1;">
+
+            <h3>Azúcar 1 kg</h3>
+            <p>Precio de oferta</p>
+            <h2 style="color: #145b46;">Bs. 8.00</h2>
+
+        </div>
+
+    </div>
+
+    <p>Promociones de demostración académica.</p>
+
+    <a asp-controller="Productos"
+       asp-action="Index"
+       style="display: inline-block;
+              margin-top: 20px;
+              background: #145b46;
+              color: white;
+              padding: 12px 20px;
+              border-radius: 6px;
+              text-decoration: none;">
+
+        Volver al inventario
+
+    </a>
+
+</section>

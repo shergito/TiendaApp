@@ -1,0 +1,6 @@
+@model IEnumerable<Producto>
+<div class="top"><div><small>INVENTARIO / PRODUCTOS</small><h1>Productos</h1><p>Administra los productos de tu tienda.</p></div><a class="btn" asp-action="Create">+ Nuevo producto</a></div>
+<section class="panel"><h2>Lista de productos</h2><div class="scroll"><table><thead><tr><th>ID</th><th>Nombre</th><th>Precio (Bs)</th><th>Stock</th><th>Vencimiento</th><th>Acciones</th></tr></thead><tbody>
+@foreach(var p in Model){<tr><td>@p.Id</td><td>@p.Nombre</td><td>@p.Precio.ToString("N2")</td><td>@p.Stock</td><td>@p.FechaVencimiento.ToString("dd/MM/yyyy")</td><td><a class="btn secondary" asp-action="Edit" asp-route-id="@p.Id">Editar</a> <a class="btn danger" asp-action="Delete" asp-route-id="@p.Id">Eliminar</a></td></tr>}
+@if(!Model.Any()){<tr><td colspan="6">No hay productos registrados.</td></tr>}
+</tbody></table></div></section>
